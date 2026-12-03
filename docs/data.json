@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T18:16+00:00",
+ "generated": "2026-12-03T05:28+00:00",
  "plan_name": "Michael Wittemann Premium Fonds",
  "start": "2026-09-29",
  "capital": 16310.98,
@@ -11,32 +11,32 @@
  "signal": {
   "forecast": {
    "B": {
-    "sigma_day": 0.0305,
+    "sigma_day": 0.0304,
     "conditions": [
      {
       "name": "200-Tage-Schnitt",
       "ok": false,
-      "trigger_price": 718.19,
-      "move": 0.0719,
-      "text": "kippt auf an bei Schluss über 718.19 $"
+      "trigger_price": 718.52,
+      "move": 0.0784,
+      "text": "kippt auf an bei Schluss über 718.52 $"
      },
      {
       "name": "6-Monats-Rendite",
       "ok": false,
-      "trigger_price": 742.62,
-      "move": 0.1084,
-      "text": "morgen positiv, solange Schluss über 742.62 $"
+      "trigger_price": 739.03,
+      "move": 0.1092,
+      "text": "morgen positiv, solange Schluss über 739.03 $"
      },
      {
       "name": "20-Tage-Schwankung",
       "ok": false,
-      "value": 0.4834,
+      "value": 0.4829,
       "move": 0.0,
       "text": "jetzt 48 %, über 30 % bei einer Tagesbewegung von mehr als 0.0 %"
      }
     ],
     "p1": 0.0,
-    "p5": 0.008,
+    "p5": 0.009,
     "flat": []
    },
    "A": {
@@ -45,28 +45,28 @@
      {
       "name": "200-Tage-Schnitt",
       "ok": false,
-      "trigger_price": 768.64,
-      "move": 0.04,
-      "text": "kippt auf an bei Schluss über 768.64 $"
+      "trigger_price": 768.94,
+      "move": 0.0407,
+      "text": "kippt auf an bei Schluss über 768.94 $"
      }
     ],
-    "p1": 0.027,
-    "p5": 0.179,
+    "p1": 0.025,
+    "p5": 0.175,
     "flat": []
    }
   },
   "forecast_prev": {
-   "B": 0.003,
-   "A": 0.136
+   "B": 0.008,
+   "A": 0.179
   },
-  "us_date": "2026-12-01",
-  "qqq_close": 670.01,
-  "qqq_ma200": 683.39,
-  "qqq_vol20": 0.4819,
-  "qqq_mom126": -0.1001,
+  "us_date": "2026-12-02",
+  "qqq_close": 666.26,
+  "qqq_ma200": 683.73,
+  "qqq_vol20": 0.4816,
+  "qqq_mom126": -0.1028,
   "qqq_trend_on": 0,
-  "spy_close": 739.05,
-  "spy_ma200": 731.58,
+  "spy_close": 738.86,
+  "spy_ma200": 731.88,
   "B": 0,
   "A": 0
  },
@@ -84,21 +84,21 @@
    "isin": "DE0009848119",
    "units": 28.194,
    "sold": 4692.0,
-   "price": 175.61
+   "price": 176.5
   },
   "0P00000CT1.F": {
    "name": "DWS Deutschland",
    "isin": "DE0008490962",
    "units": 12.816,
    "sold": 4140.97,
-   "price": 335.5
+   "price": 337.67
   },
   "0P00019QIN.F": {
    "name": "Sparkasse Karlsruhe - Premium Fonds",
    "isin": "",
    "units": 56.805,
    "sold": 7613.07,
-   "price": 136.65
+   "price": 137.44
   }
  },
  "funds_start": 16310.98,
@@ -568,7 +568,7 @@
   },
   {
    "date": "2026-12-02",
-   "funds": 16264.12,
+   "funds": 16357.59,
    "msci": 16547.87,
    "plan": 14987.19,
    "msci_after_tax": 16505.66,
@@ -825,12 +825,5 @@
   "tax": "26,375 % Abgeltungsteuer und Soli auf jeden realisierten Gewinn, Verlustverrechnung, kein Sparer-Pauschbetrag, keine Kirchensteuer. MSCI-Fonds 30 % Teilfreistellung, Plan-Produkte ohne. Xetra-Gold nach einem Jahr steuerfrei. Vorabpauschale und Steuer auf Ausschuettungen nicht beruecksichtigt.",
   "prices": "Kurse von Yahoo Finance, um Ausschuettungen bereinigt. Handel zum Eroeffnungskurs plus/minus halbem Spread (je Produkt geschaetzt)."
  },
- "stale": [],
- "live": {
-  "time": "2026-12-02T01:50+00:00",
-  "plan": 14911.8,
-  "msci": 16482.81,
-  "funds": 16167.23,
-  "funds_raw": 16911.97
- }
+ "stale": []
 }
