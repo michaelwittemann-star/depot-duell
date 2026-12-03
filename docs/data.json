@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T21:09+00:00",
+ "generated": "2026-12-03T21:30+00:00",
  "plan_name": "Michael Wittemann Premium Fonds",
  "start": "2026-09-29",
  "capital": 16310.98,
@@ -16,57 +16,57 @@
      {
       "name": "200-Tage-Schnitt",
       "ok": false,
-      "trigger_price": 718.52,
-      "move": 0.0784,
-      "text": "kippt auf an bei Schluss über 718.52 $"
+      "trigger_price": 718.89,
+      "move": 0.0695,
+      "text": "kippt auf an bei Schluss über 718.89 $"
      },
      {
       "name": "6-Monats-Rendite",
       "ok": false,
-      "trigger_price": 739.03,
-      "move": 0.1092,
-      "text": "morgen positiv, solange Schluss über 739.03 $"
+      "trigger_price": 703.55,
+      "move": 0.0467,
+      "text": "morgen positiv, solange Schluss über 703.55 $"
      },
      {
       "name": "20-Tage-Schwankung",
       "ok": false,
-      "value": 0.4829,
+      "value": 0.4827,
       "move": 0.0,
       "text": "jetzt 48 %, über 30 % bei einer Tagesbewegung von mehr als 0.0 %"
      }
     ],
     "p1": 0.0,
-    "p5": 0.009,
+    "p5": 0.007,
     "flat": []
    },
    "A": {
-    "sigma_day": 0.0203,
+    "sigma_day": 0.0199,
     "conditions": [
      {
       "name": "200-Tage-Schnitt",
       "ok": false,
-      "trigger_price": 768.94,
+      "trigger_price": 769.26,
       "move": 0.0407,
-      "text": "kippt auf an bei Schluss über 768.94 $"
+      "text": "kippt auf an bei Schluss über 769.26 $"
      }
     ],
-    "p1": 0.025,
-    "p5": 0.175,
+    "p1": 0.022,
+    "p5": 0.171,
     "flat": []
    }
   },
   "forecast_prev": {
-   "B": 0.008,
-   "A": 0.179
+   "B": 0.009,
+   "A": 0.175
   },
-  "us_date": "2026-12-02",
-  "qqq_close": 666.26,
-  "qqq_ma200": 683.73,
-  "qqq_vol20": 0.4816,
-  "qqq_mom126": -0.1028,
+  "us_date": "2026-12-03",
+  "qqq_close": 672.16,
+  "qqq_ma200": 684.07,
+  "qqq_vol20": 0.4814,
+  "qqq_mom126": -0.0905,
   "qqq_trend_on": 0,
-  "spy_close": 738.86,
-  "spy_ma200": 731.88,
+  "spy_close": 739.18,
+  "spy_ma200": 732.18,
   "B": 0,
   "A": 0
  },
