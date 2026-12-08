@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T08:17+00:00",
+ "generated": "2026-12-08T17:01+00:00",
  "plan_name": "Michael Wittemann Premium Fonds",
  "start": "2026-09-29",
  "capital": 16310.98,
@@ -605,6 +605,16 @@
    "plan_after_tax": 15184.73,
    "B": 0,
    "A": 0
+  },
+  {
+   "date": "2026-12-08",
+   "funds": 16458.67,
+   "msci": 16194.7,
+   "plan": 15248.81,
+   "msci_after_tax": 16194.7,
+   "plan_after_tax": 15248.81,
+   "B": 0,
+   "A": 0
   }
  ],
  "trades": [
@@ -732,40 +742,40 @@
    "sleeve": "M",
    "product": "MSCI",
    "units": 1161.7431,
-   "price": 13.96,
-   "value": 16217.93
+   "price": 13.94,
+   "value": 16194.7
   },
   {
    "depot": "Michael Wittemann Premium Fonds",
    "sleeve": "G",
    "product": "GOLD",
    "units": 28.0,
-   "price": 111.21,
-   "value": 3113.88
+   "price": 111.73,
+   "value": 3128.44
   },
   {
    "depot": "Michael Wittemann Premium Fonds",
    "sleeve": "B",
    "product": "UST20",
    "units": 2920.0,
-   "price": 2.7961,
-   "value": 8164.61
+   "price": 2.8088,
+   "value": 8201.7
   },
   {
    "depot": "Michael Wittemann Premium Fonds",
    "sleeve": "A",
    "product": "UST710",
    "units": 13.0,
-   "price": 151.345,
-   "value": 1967.49
+   "price": 151.625,
+   "value": 1971.12
   },
   {
    "depot": "Michael Wittemann Premium Fonds",
    "sleeve": "A",
    "product": "GOLD",
    "units": 17.0,
-   "price": 111.21,
-   "value": 1890.57
+   "price": 111.73,
+   "value": 1899.41
   },
   {
    "depot": "Michael Wittemann Premium Fonds",
@@ -773,7 +783,7 @@
    "product": "CASH",
    "units": null,
    "price": null,
-   "value": 48.18
+   "value": 48.14
   }
  ],
  "totals": {
@@ -783,7 +793,7 @@
    "loss_pot": 0.0
   },
   "Michael Wittemann Premium Fonds": {
-   "fees": 2.01,
+   "fees": 2.05,
    "taxes": -107.58,
    "loss_pot": -855.47
   }
