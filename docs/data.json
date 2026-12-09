@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T19:17+00:00",
+ "generated": "2026-12-09T22:39+00:00",
  "plan_name": "Michael Wittemann Premium Fonds",
  "start": "2026-09-29",
  "capital": 16310.98,
@@ -16,21 +16,21 @@
      {
       "name": "200-Tage-Schnitt",
       "ok": false,
-      "trigger_price": 719.61,
-      "move": 0.1076,
-      "text": "kippt auf an bei Schluss über 719.61 $"
+      "trigger_price": 719.82,
+      "move": 0.1012,
+      "text": "kippt auf an bei Schluss über 719.82 $"
      },
      {
       "name": "6-Monats-Rendite",
       "ok": false,
-      "trigger_price": 692.21,
-      "move": 0.0654,
-      "text": "morgen positiv, solange Schluss über 692.21 $"
+      "trigger_price": 715.59,
+      "move": 0.0947,
+      "text": "morgen positiv, solange Schluss über 715.59 $"
      },
      {
       "name": "20-Tage-Schwankung",
       "ok": false,
-      "value": 0.4095,
+      "value": 0.4101,
       "move": 0.0,
       "text": "jetzt 41 %, über 30 % bei einer Tagesbewegung von mehr als 0.0 %"
      }
@@ -45,9 +45,9 @@
      {
       "name": "200-Tage-Schnitt",
       "ok": false,
-      "trigger_price": 769.95,
-      "move": 0.0629,
-      "text": "kippt auf an bei Schluss über 769.95 $"
+      "trigger_price": 770.14,
+      "move": 0.0626,
+      "text": "kippt auf an bei Schluss über 770.14 $"
      }
     ],
     "p1": 0.0,
@@ -57,16 +57,16 @@
   },
   "forecast_prev": {
    "B": 0.0,
-   "A": 0.042
+   "A": 0.044
   },
-  "us_date": "2026-12-08",
-  "qqq_close": 649.73,
-  "qqq_ma200": 684.77,
-  "qqq_vol20": 0.4116,
-  "qqq_mom126": -0.0801,
+  "us_date": "2026-12-09",
+  "qqq_close": 653.69,
+  "qqq_ma200": 685.01,
+  "qqq_vol20": 0.4121,
+  "qqq_mom126": -0.0556,
   "qqq_trend_on": 0,
-  "spy_close": 724.36,
-  "spy_ma200": 732.84,
+  "spy_close": 724.75,
+  "spy_ma200": 733.06,
   "B": 0,
   "A": 0
  },
@@ -98,7 +98,7 @@
    "isin": "",
    "units": 56.805,
    "sold": 7613.07,
-   "price": 137.35
+   "price": 136.99
   }
  },
  "funds_start": 16310.98,
@@ -618,7 +618,7 @@
   },
   {
    "date": "2026-12-09",
-   "funds": 16403.28,
+   "funds": 16383.73,
    "msci": 16276.02,
    "plan": 15237.24,
    "msci_after_tax": 16276.02,
