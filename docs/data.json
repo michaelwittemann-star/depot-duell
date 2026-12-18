@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T14:31+00:00",
+ "generated": "2026-12-18T00:58+00:00",
  "plan_name": "Michael Wittemann Premium Fonds",
  "start": "2026-09-29",
  "capital": 16310.98,
@@ -11,62 +11,62 @@
  "signal": {
   "forecast": {
    "B": {
-    "sigma_day": 0.0263,
+    "sigma_day": 0.0281,
     "conditions": [
      {
       "name": "200-Tage-Schnitt",
       "ok": false,
-      "trigger_price": 720.57,
-      "move": 0.1278,
-      "text": "kippt auf an bei Schluss über 720.57 $"
+      "trigger_price": 720.89,
+      "move": 0.0802,
+      "text": "kippt auf an bei Schluss über 720.89 $"
      },
      {
       "name": "6-Monats-Rendite",
       "ok": false,
-      "trigger_price": 739.04,
-      "move": 0.1567,
-      "text": "morgen positiv, solange Schluss über 739.04 $"
+      "trigger_price": 737.18,
+      "move": 0.1046,
+      "text": "morgen positiv, solange Schluss über 737.18 $"
      },
      {
       "name": "20-Tage-Schwankung",
       "ok": false,
-      "value": 0.4169,
+      "value": 0.4463,
       "move": 0.0,
-      "text": "jetzt 42 %, über 30 % bei einer Tagesbewegung von mehr als 0.0 %"
+      "text": "jetzt 45 %, über 30 % bei einer Tagesbewegung von mehr als 0.0 %"
      }
     ],
     "p1": 0.0,
-    "p5": 0.0,
+    "p5": 0.005,
     "flat": []
    },
    "A": {
-    "sigma_day": 0.0175,
+    "sigma_day": 0.0192,
     "conditions": [
      {
       "name": "200-Tage-Schnitt",
       "ok": false,
-      "trigger_price": 770.62,
-      "move": 0.107,
-      "text": "kippt auf an bei Schluss über 770.62 $"
+      "trigger_price": 770.85,
+      "move": 0.0719,
+      "text": "kippt auf an bei Schluss über 770.85 $"
      }
     ],
     "p1": 0.0,
-    "p5": 0.004,
+    "p5": 0.046,
     "flat": []
    }
   },
   "forecast_prev": {
    "B": 0.0,
-   "A": 0.001
+   "A": 0.004
   },
-  "us_date": "2026-12-16",
-  "qqq_close": 638.94,
-  "qqq_ma200": 685.7,
-  "qqq_vol20": 0.4186,
-  "qqq_mom126": -0.1138,
+  "us_date": "2026-12-17",
+  "qqq_close": 667.39,
+  "qqq_ma200": 686.0,
+  "qqq_vol20": 0.4487,
+  "qqq_mom126": -0.0969,
   "qqq_trend_on": 0,
-  "spy_close": 696.15,
-  "spy_ma200": 733.47,
+  "spy_close": 719.14,
+  "spy_ma200": 733.66,
   "B": 0,
   "A": 0
  },
@@ -84,25 +84,25 @@
    "isin": "DE0009848119",
    "units": 28.194,
    "sold": 4692.0,
-   "price": 170.55
+   "price": 171.31
   },
   "0P00000CT1.F": {
    "name": "DWS Deutschland",
    "isin": "DE0008490962",
    "units": 12.816,
    "sold": 4140.97,
-   "price": 326.77
+   "price": 329.16
   },
   "0P00019QIN.F": {
    "name": "Sparkasse Karlsruhe - Premium Fonds",
    "isin": "",
    "units": 56.805,
    "sold": 7613.07,
-   "price": 135.09
+   "price": 134.91
   }
  },
  "funds_start": 16310.98,
- "funds_scale": 0.9559638361,
+ "funds_scale": 0.9641648948,
  "waiting": false,
  "waiting_text": "Deine Käufe vom 29.09.2026 sind erfasst. Die erste Bewertung erscheint, sobald der Schlusskurs des Starttags vorliegt (nach 17:35 Uhr).",
  "history": [
@@ -118,7 +118,7 @@
   },
   {
    "date": "2026-09-30",
-   "funds": 16229.51,
+   "funds": 16229.57,
    "msci": 16317.84,
    "plan": 16397.22,
    "msci_after_tax": 16317.84,
@@ -128,7 +128,7 @@
   },
   {
    "date": "2026-10-01",
-   "funds": 16157.22,
+   "funds": 16157.61,
    "msci": 16359.67,
    "plan": 16211.19,
    "msci_after_tax": 16352.19,
@@ -138,7 +138,7 @@
   },
   {
    "date": "2026-10-02",
-   "funds": 16176.93,
+   "funds": 16177.05,
    "msci": 16529.28,
    "plan": 16592.79,
    "msci_after_tax": 16490.5,
@@ -148,7 +148,7 @@
   },
   {
    "date": "2026-10-05",
-   "funds": 16251.45,
+   "funds": 16251.3,
    "msci": 16626.87,
    "plan": 16827.6,
    "msci_after_tax": 16570.08,
@@ -158,7 +158,7 @@
   },
   {
    "date": "2026-10-06",
-   "funds": 16308.89,
+   "funds": 16309.08,
    "msci": 16701.22,
    "plan": 17163.38,
    "msci_after_tax": 16630.71,
@@ -168,7 +168,7 @@
   },
   {
    "date": "2026-10-07",
-   "funds": 16278.22,
+   "funds": 16277.78,
    "msci": 16626.87,
    "plan": 16945.77,
    "msci_after_tax": 16570.08,
@@ -178,7 +178,7 @@
   },
   {
    "date": "2026-10-08",
-   "funds": 16179.04,
+   "funds": 16178.53,
    "msci": 16554.84,
    "plan": 16892.24,
    "msci_after_tax": 16511.34,
@@ -188,7 +188,7 @@
   },
   {
    "date": "2026-10-09",
-   "funds": 16242.63,
+   "funds": 16241.82,
    "msci": 16675.66,
    "plan": 16959.91,
    "msci_after_tax": 16609.87,
@@ -198,7 +198,7 @@
   },
   {
    "date": "2026-10-12",
-   "funds": 16290.56,
+   "funds": 16289.35,
    "msci": 16703.54,
    "plan": 16967.88,
    "msci_after_tax": 16632.61,
@@ -208,7 +208,7 @@
   },
   {
    "date": "2026-10-13",
-   "funds": 16348.79,
+   "funds": 16347.26,
    "msci": 16566.46,
    "plan": 16778.35,
    "msci_after_tax": 16520.82,
@@ -218,7 +218,7 @@
   },
   {
    "date": "2026-10-14",
-   "funds": 16336.7,
+   "funds": 16335.41,
    "msci": 16566.46,
    "plan": 16585.44,
    "msci_after_tax": 16520.82,
@@ -228,7 +228,7 @@
   },
   {
    "date": "2026-10-15",
-   "funds": 16247.72,
+   "funds": 16245.73,
    "msci": 16515.34,
    "plan": 16336.57,
    "msci_after_tax": 16479.13,
@@ -238,7 +238,7 @@
   },
   {
    "date": "2026-10-16",
-   "funds": 16315.97,
+   "funds": 16313.88,
    "msci": 16485.13,
    "plan": 16165.02,
    "msci_after_tax": 16454.5,
@@ -248,7 +248,7 @@
   },
   {
    "date": "2026-10-19",
-   "funds": 16318.44,
+   "funds": 16315.42,
    "msci": 16524.63,
    "plan": 16281.03,
    "msci_after_tax": 16486.71,
@@ -258,7 +258,7 @@
   },
   {
    "date": "2026-10-20",
-   "funds": 16212.77,
+   "funds": 16209.76,
    "msci": 16515.34,
    "plan": 16159.92,
    "msci_after_tax": 16479.13,
@@ -268,7 +268,7 @@
   },
   {
    "date": "2026-10-21",
-   "funds": 16307.87,
+   "funds": 16304.68,
    "msci": 16673.34,
    "plan": 16344.74,
    "msci_after_tax": 16607.98,
@@ -278,7 +278,7 @@
   },
   {
    "date": "2026-10-22",
-   "funds": 16270.59,
+   "funds": 16267.73,
    "msci": 16592.01,
    "plan": 15808.02,
    "msci_after_tax": 16541.66,
@@ -288,7 +288,7 @@
   },
   {
    "date": "2026-10-23",
-   "funds": 16247.41,
+   "funds": 16243.53,
    "msci": 16561.81,
    "plan": 15745.66,
    "msci_after_tax": 16517.03,
@@ -298,7 +298,7 @@
   },
   {
    "date": "2026-10-26",
-   "funds": 16252.21,
+   "funds": 16248.55,
    "msci": 16638.48,
    "plan": 15916.78,
    "msci_after_tax": 16579.55,
@@ -308,7 +308,7 @@
   },
   {
    "date": "2026-10-27",
-   "funds": 16324.67,
+   "funds": 16320.8,
    "msci": 16794.16,
    "plan": 16260.01,
    "msci_after_tax": 16706.5,
@@ -318,7 +318,7 @@
   },
   {
    "date": "2026-10-28",
-   "funds": 16403.82,
+   "funds": 16400.15,
    "msci": 16794.16,
    "plan": 16278.78,
    "msci_after_tax": 16706.5,
@@ -328,7 +328,7 @@
   },
   {
    "date": "2026-10-29",
-   "funds": 16492.64,
+   "funds": 16489.34,
    "msci": 16794.16,
    "plan": 16059.94,
    "msci_after_tax": 16706.5,
@@ -338,7 +338,7 @@
   },
   {
    "date": "2026-10-30",
-   "funds": 16462.18,
+   "funds": 16458.63,
    "msci": 16622.22,
    "plan": 15308.38,
    "msci_after_tax": 16566.29,
@@ -348,7 +348,7 @@
   },
   {
    "date": "2026-11-02",
-   "funds": 16429.96,
+   "funds": 16426.65,
    "msci": 16708.19,
    "plan": 15407.69,
    "msci_after_tax": 16636.4,
@@ -358,7 +358,7 @@
   },
   {
    "date": "2026-11-03",
-   "funds": 16445.84,
+   "funds": 16442.02,
    "msci": 16592.01,
    "plan": 15098.73,
    "msci_after_tax": 16541.66,
@@ -368,7 +368,7 @@
   },
   {
    "date": "2026-11-04",
-   "funds": 16523.31,
+   "funds": 16520.51,
    "msci": 16694.25,
    "plan": 15534.9,
    "msci_after_tax": 16625.03,
@@ -378,7 +378,7 @@
   },
   {
    "date": "2026-11-05",
-   "funds": 16640.41,
+   "funds": 16636.08,
    "msci": 16294.61,
    "plan": 15208.43,
    "msci_after_tax": 16294.61,
@@ -388,7 +388,7 @@
   },
   {
    "date": "2026-11-06",
-   "funds": 16427.63,
+   "funds": 16423.34,
    "msci": 16234.2,
    "plan": 15269.12,
    "msci_after_tax": 16234.2,
@@ -398,7 +398,7 @@
   },
   {
    "date": "2026-11-09",
-   "funds": 16423.88,
+   "funds": 16419.13,
    "msci": 16336.43,
    "plan": 15389.7,
    "msci_after_tax": 16333.24,
@@ -408,7 +408,7 @@
   },
   {
    "date": "2026-11-10",
-   "funds": 16596.79,
+   "funds": 16592.44,
    "msci": 16313.2,
    "plan": 15246.52,
    "msci_after_tax": 16313.2,
@@ -418,7 +418,7 @@
   },
   {
    "date": "2026-11-11",
-   "funds": 16667.78,
+   "funds": 16663.58,
    "msci": 16619.9,
    "plan": 15534.83,
    "msci_after_tax": 16564.4,
@@ -428,7 +428,7 @@
   },
   {
    "date": "2026-11-12",
-   "funds": 16755.03,
+   "funds": 16751.16,
    "msci": 16598.98,
    "plan": 15412.37,
    "msci_after_tax": 16547.34,
@@ -438,7 +438,7 @@
   },
   {
    "date": "2026-11-13",
-   "funds": 16757.64,
+   "funds": 16753.77,
    "msci": 16459.58,
    "plan": 15203.72,
    "msci_after_tax": 16433.66,
@@ -448,7 +448,7 @@
   },
   {
    "date": "2026-11-16",
-   "funds": 16751.14,
+   "funds": 16746.59,
    "msci": 16447.96,
    "plan": 15112.76,
    "msci_after_tax": 16424.19,
@@ -458,7 +458,7 @@
   },
   {
    "date": "2026-11-17",
-   "funds": 16631.21,
+   "funds": 16626.84,
    "msci": 16080.85,
    "plan": 14929.84,
    "msci_after_tax": 16080.85,
@@ -468,7 +468,7 @@
   },
   {
    "date": "2026-11-18",
-   "funds": 16489.81,
+   "funds": 16485.5,
    "msci": 16059.94,
    "plan": 14984.81,
    "msci_after_tax": 16059.94,
@@ -478,7 +478,7 @@
   },
   {
    "date": "2026-11-19",
-   "funds": 16343.26,
+   "funds": 16339.81,
    "msci": 16011.14,
    "plan": 14989.59,
    "msci_after_tax": 16011.14,
@@ -488,7 +488,7 @@
   },
   {
    "date": "2026-11-20",
-   "funds": 16071.41,
+   "funds": 16067.42,
    "msci": 15530.18,
    "plan": 14538.62,
    "msci_after_tax": 15530.18,
@@ -498,7 +498,7 @@
   },
   {
    "date": "2026-11-23",
-   "funds": 15989.03,
+   "funds": 15984.68,
    "msci": 16143.58,
    "plan": 15081.28,
    "msci_after_tax": 16143.58,
@@ -508,7 +508,7 @@
   },
   {
    "date": "2026-11-24",
-   "funds": 16052.47,
+   "funds": 16047.07,
    "msci": 15881.03,
    "plan": 14908.0,
    "msci_after_tax": 15881.03,
@@ -518,7 +518,7 @@
   },
   {
    "date": "2026-11-25",
-   "funds": 16075.38,
+   "funds": 16070.04,
    "msci": 15632.42,
    "plan": 14861.3,
    "msci_after_tax": 15632.42,
@@ -528,7 +528,7 @@
   },
   {
    "date": "2026-11-26",
-   "funds": 16123.64,
+   "funds": 16117.89,
    "msci": 16018.11,
    "plan": 14956.56,
    "msci_after_tax": 16018.11,
@@ -538,7 +538,7 @@
   },
   {
    "date": "2026-11-27",
-   "funds": 16060.79,
+   "funds": 16198.58,
    "msci": 16187.73,
    "plan": 14953.35,
    "msci_after_tax": 16187.73,
@@ -548,7 +548,7 @@
   },
   {
    "date": "2026-11-30",
-   "funds": 16194.52,
+   "funds": 16333.45,
    "msci": 16355.02,
    "plan": 15029.68,
    "msci_after_tax": 16348.4,
@@ -558,7 +558,7 @@
   },
   {
    "date": "2026-12-01",
-   "funds": 16264.12,
+   "funds": 16403.65,
    "msci": 16482.81,
    "plan": 14911.8,
    "msci_after_tax": 16452.61,
@@ -568,7 +568,7 @@
   },
   {
    "date": "2026-12-02",
-   "funds": 16357.59,
+   "funds": 16497.92,
    "msci": 16547.87,
    "plan": 14987.19,
    "msci_after_tax": 16505.66,
@@ -578,7 +578,7 @@
   },
   {
    "date": "2026-12-03",
-   "funds": 16417.36,
+   "funds": 16558.2,
    "msci": 16703.54,
    "plan": 15139.25,
    "msci_after_tax": 16632.61,
@@ -588,7 +588,7 @@
   },
   {
    "date": "2026-12-04",
-   "funds": 16482.18,
+   "funds": 16623.58,
    "msci": 16575.75,
    "plan": 15234.16,
    "msci_after_tax": 16528.4,
@@ -598,7 +598,7 @@
   },
   {
    "date": "2026-12-07",
-   "funds": 16458.67,
+   "funds": 16599.86,
    "msci": 16217.93,
    "plan": 15184.73,
    "msci_after_tax": 16217.93,
@@ -608,7 +608,7 @@
   },
   {
    "date": "2026-12-08",
-   "funds": 16403.28,
+   "funds": 16544.0,
    "msci": 16194.7,
    "plan": 15248.81,
    "msci_after_tax": 16194.7,
@@ -618,7 +618,7 @@
   },
   {
    "date": "2026-12-09",
-   "funds": 16369.86,
+   "funds": 16510.29,
    "msci": 16276.02,
    "plan": 15237.24,
    "msci_after_tax": 16276.02,
@@ -628,7 +628,7 @@
   },
   {
    "date": "2026-12-10",
-   "funds": 16380.33,
+   "funds": 16520.85,
    "msci": 16052.97,
    "plan": 15343.4,
    "msci_after_tax": 16052.97,
@@ -638,7 +638,7 @@
   },
   {
    "date": "2026-12-11",
-   "funds": 16147.12,
+   "funds": 16285.64,
    "msci": 16059.94,
    "plan": 15389.29,
    "msci_after_tax": 16059.94,
@@ -648,7 +648,7 @@
   },
   {
    "date": "2026-12-14",
-   "funds": 16112.73,
+   "funds": 16250.96,
    "msci": 16013.47,
    "plan": 15424.66,
    "msci_after_tax": 16013.47,
@@ -658,7 +658,7 @@
   },
   {
    "date": "2026-12-15",
-   "funds": 16060.89,
+   "funds": 16198.67,
    "msci": 15783.44,
    "plan": 15428.61,
    "msci_after_tax": 15783.44,
@@ -668,11 +668,21 @@
   },
   {
    "date": "2026-12-16",
-   "funds": 15936.07,
+   "funds": 16072.78,
    "msci": 15795.06,
    "plan": 15390.03,
    "msci_after_tax": 15795.06,
    "plan_after_tax": 15390.03,
+   "B": 0,
+   "A": 0
+  },
+  {
+   "date": "2026-12-17",
+   "funds": 16113.11,
+   "msci": 16234.2,
+   "plan": 15115.19,
+   "msci_after_tax": 16234.2,
+   "plan_after_tax": 15115.19,
    "B": 0,
    "A": 0
   }
@@ -802,40 +812,40 @@
    "sleeve": "M",
    "product": "MSCI",
    "units": 1161.7431,
-   "price": 13.596,
-   "value": 15795.06
+   "price": 13.974,
+   "value": 16234.2
   },
   {
    "depot": "Michael Wittemann Premium Fonds",
    "sleeve": "G",
    "product": "GOLD",
    "units": 28.0,
-   "price": 108.88,
-   "value": 3048.64
+   "price": 110.4,
+   "value": 3091.2
   },
   {
    "depot": "Michael Wittemann Premium Fonds",
    "sleeve": "B",
    "product": "UST20",
    "units": 2920.0,
-   "price": 2.8829,
-   "value": 8418.07
+   "price": 2.7728,
+   "value": 8096.58
   },
   {
    "depot": "Michael Wittemann Premium Fonds",
    "sleeve": "A",
    "product": "UST710",
    "units": 13.0,
-   "price": 155.735,
-   "value": 2024.56
+   "price": 154.065,
+   "value": 2002.85
   },
   {
    "depot": "Michael Wittemann Premium Fonds",
    "sleeve": "A",
    "product": "GOLD",
    "units": 17.0,
-   "price": 108.88,
-   "value": 1850.96
+   "price": 110.4,
+   "value": 1876.8
   },
   {
    "depot": "Michael Wittemann Premium Fonds",
@@ -843,7 +853,7 @@
    "product": "CASH",
    "units": null,
    "price": null,
-   "value": 47.81
+   "value": 47.77
   }
  ],
  "totals": {
@@ -853,7 +863,7 @@
    "loss_pot": 0.0
   },
   "Michael Wittemann Premium Fonds": {
-   "fees": 2.38,
+   "fees": 2.42,
    "taxes": -107.58,
    "loss_pot": -855.47
   }
@@ -925,12 +935,5 @@
   "tax": "26,375 % Abgeltungsteuer und Soli auf jeden realisierten Gewinn, Verlustverrechnung, kein Sparer-Pauschbetrag, keine Kirchensteuer. MSCI-Fonds 30 % Teilfreistellung, Plan-Produkte ohne. Xetra-Gold nach einem Jahr steuerfrei. Vorabpauschale und Steuer auf Ausschuettungen nicht beruecksichtigt.",
   "prices": "Kurse von Yahoo Finance, um Ausschuettungen bereinigt. Handel zum Eroeffnungskurs plus/minus halbem Spread (je Produkt geschaetzt)."
  },
- "stale": [],
- "live": {
-  "time": "2026-12-17T18:16+00:00",
-  "plan": 15115.23,
-  "msci": 16234.2,
-  "funds": 15936.07,
-  "funds_raw": 16670.16
- }
+ "stale": []
 }
