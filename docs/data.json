@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T14:12+00:00",
+ "generated": "2026-12-19T00:52+00:00",
  "plan_name": "Michael Wittemann Premium Fonds",
  "start": "2026-09-29",
  "capital": 16310.98,
@@ -11,28 +11,28 @@
  "signal": {
   "forecast": {
    "B": {
-    "sigma_day": 0.0281,
+    "sigma_day": 0.0278,
     "conditions": [
      {
       "name": "200-Tage-Schnitt",
       "ok": false,
-      "trigger_price": 720.89,
-      "move": 0.0802,
-      "text": "kippt auf an bei Schluss über 720.89 $"
+      "trigger_price": 721.32,
+      "move": 0.064,
+      "text": "kippt auf an bei Schluss über 721.32 $"
      },
      {
       "name": "6-Monats-Rendite",
       "ok": false,
-      "trigger_price": 737.18,
-      "move": 0.1046,
-      "text": "morgen positiv, solange Schluss über 737.18 $"
+      "trigger_price": 712.91,
+      "move": 0.0516,
+      "text": "morgen positiv, solange Schluss über 712.91 $"
      },
      {
       "name": "20-Tage-Schwankung",
       "ok": false,
-      "value": 0.4463,
+      "value": 0.4409,
       "move": 0.0,
-      "text": "jetzt 45 %, über 30 % bei einer Tagesbewegung von mehr als 0.0 %"
+      "text": "jetzt 44 %, über 30 % bei einer Tagesbewegung von mehr als 0.0 %"
      }
     ],
     "p1": 0.0,
@@ -40,33 +40,33 @@
     "flat": []
    },
    "A": {
-    "sigma_day": 0.0192,
+    "sigma_day": 0.0188,
     "conditions": [
      {
       "name": "200-Tage-Schnitt",
       "ok": false,
-      "trigger_price": 770.85,
-      "move": 0.0719,
-      "text": "kippt auf an bei Schluss über 770.85 $"
+      "trigger_price": 771.16,
+      "move": 0.0602,
+      "text": "kippt auf an bei Schluss über 771.16 $"
      }
     ],
-    "p1": 0.0,
-    "p5": 0.046,
+    "p1": 0.001,
+    "p5": 0.072,
     "flat": []
    }
   },
   "forecast_prev": {
-   "B": 0.0,
-   "A": 0.004
+   "B": 0.005,
+   "A": 0.046
   },
-  "us_date": "2026-12-17",
-  "qqq_close": 667.39,
-  "qqq_ma200": 686.0,
-  "qqq_vol20": 0.4487,
-  "qqq_mom126": -0.0969,
+  "us_date": "2026-12-18",
+  "qqq_close": 677.9,
+  "qqq_ma200": 686.35,
+  "qqq_vol20": 0.4431,
+  "qqq_mom126": -0.0804,
   "qqq_trend_on": 0,
-  "spy_close": 719.14,
-  "spy_ma200": 733.66,
+  "spy_close": 727.39,
+  "spy_ma200": 733.92,
   "B": 0,
   "A": 0
  },
@@ -380,9 +380,9 @@
    "date": "2026-11-05",
    "funds": 16636.08,
    "msci": 16294.61,
-   "plan": 15208.43,
+   "plan": 15012.46,
    "msci_after_tax": 16294.61,
-   "plan_after_tax": 15208.43,
+   "plan_after_tax": 15012.46,
    "B": 0,
    "A": 1
   },
@@ -390,9 +390,9 @@
    "date": "2026-11-06",
    "funds": 16423.34,
    "msci": 16234.2,
-   "plan": 15269.12,
+   "plan": 15071.74,
    "msci_after_tax": 16234.2,
-   "plan_after_tax": 15269.12,
+   "plan_after_tax": 15071.74,
    "B": 0,
    "A": 1
   },
@@ -400,9 +400,9 @@
    "date": "2026-11-09",
    "funds": 16419.13,
    "msci": 16336.43,
-   "plan": 15389.7,
+   "plan": 15193.38,
    "msci_after_tax": 16333.24,
-   "plan_after_tax": 15389.7,
+   "plan_after_tax": 15193.38,
    "B": 0,
    "A": 1
   },
@@ -410,9 +410,9 @@
    "date": "2026-11-10",
    "funds": 16592.44,
    "msci": 16313.2,
-   "plan": 15246.52,
+   "plan": 15052.24,
    "msci_after_tax": 16313.2,
-   "plan_after_tax": 15246.52,
+   "plan_after_tax": 15052.24,
    "B": 0,
    "A": 1
   },
@@ -420,9 +420,9 @@
    "date": "2026-11-11",
    "funds": 16663.58,
    "msci": 16619.9,
-   "plan": 15534.83,
+   "plan": 15339.47,
    "msci_after_tax": 16564.4,
-   "plan_after_tax": 15534.83,
+   "plan_after_tax": 15339.47,
    "B": 0,
    "A": 1
   },
@@ -430,9 +430,9 @@
    "date": "2026-11-12",
    "funds": 16751.16,
    "msci": 16598.98,
-   "plan": 15412.37,
+   "plan": 15217.92,
    "msci_after_tax": 16547.34,
-   "plan_after_tax": 15412.37,
+   "plan_after_tax": 15217.92,
    "B": 0,
    "A": 1
   },
@@ -440,9 +440,9 @@
    "date": "2026-11-13",
    "funds": 16753.77,
    "msci": 16459.58,
-   "plan": 15203.72,
+   "plan": 15010.27,
    "msci_after_tax": 16433.66,
-   "plan_after_tax": 15203.72,
+   "plan_after_tax": 15010.27,
    "B": 0,
    "A": 1
   },
@@ -450,9 +450,9 @@
    "date": "2026-11-16",
    "funds": 16746.59,
    "msci": 16447.96,
-   "plan": 15112.76,
+   "plan": 14919.3,
    "msci_after_tax": 16424.19,
-   "plan_after_tax": 15112.76,
+   "plan_after_tax": 14919.3,
    "B": 0,
    "A": 1
   },
@@ -460,9 +460,9 @@
    "date": "2026-11-17",
    "funds": 16626.84,
    "msci": 16080.85,
-   "plan": 14929.84,
+   "plan": 14735.8,
    "msci_after_tax": 16080.85,
-   "plan_after_tax": 14929.84,
+   "plan_after_tax": 14735.8,
    "B": 0,
    "A": 1
   },
@@ -470,9 +470,9 @@
    "date": "2026-11-18",
    "funds": 16485.5,
    "msci": 16059.94,
-   "plan": 14984.81,
+   "plan": 14788.81,
    "msci_after_tax": 16059.94,
-   "plan_after_tax": 14984.81,
+   "plan_after_tax": 14788.81,
    "B": 0,
    "A": 1
   },
@@ -480,9 +480,9 @@
    "date": "2026-11-19",
    "funds": 16339.81,
    "msci": 16011.14,
-   "plan": 14989.59,
+   "plan": 14793.7,
    "msci_after_tax": 16011.14,
-   "plan_after_tax": 14989.59,
+   "plan_after_tax": 14793.7,
    "B": 0,
    "A": 1
   },
@@ -490,9 +490,9 @@
    "date": "2026-11-20",
    "funds": 16067.42,
    "msci": 15530.18,
-   "plan": 14538.62,
+   "plan": 14340.1,
    "msci_after_tax": 15530.18,
-   "plan_after_tax": 14538.62,
+   "plan_after_tax": 14340.1,
    "B": 0,
    "A": 1
   },
@@ -500,9 +500,9 @@
    "date": "2026-11-23",
    "funds": 15984.68,
    "msci": 16143.58,
-   "plan": 15081.28,
+   "plan": 14880.57,
    "msci_after_tax": 16143.58,
-   "plan_after_tax": 15081.28,
+   "plan_after_tax": 14880.57,
    "B": 0,
    "A": 0
   },
@@ -510,9 +510,9 @@
    "date": "2026-11-24",
    "funds": 16047.07,
    "msci": 15881.03,
-   "plan": 14908.0,
+   "plan": 14707.55,
    "msci_after_tax": 15881.03,
-   "plan_after_tax": 14908.0,
+   "plan_after_tax": 14707.55,
    "B": 0,
    "A": 0
   },
@@ -520,9 +520,9 @@
    "date": "2026-11-25",
    "funds": 16070.04,
    "msci": 15632.42,
-   "plan": 14861.3,
+   "plan": 14658.8,
    "msci_after_tax": 15632.42,
-   "plan_after_tax": 14861.3,
+   "plan_after_tax": 14658.8,
    "B": 0,
    "A": 0
   },
@@ -530,9 +530,9 @@
    "date": "2026-11-26",
    "funds": 16117.89,
    "msci": 16018.11,
-   "plan": 14956.56,
+   "plan": 14755.06,
    "msci_after_tax": 16018.11,
-   "plan_after_tax": 14956.56,
+   "plan_after_tax": 14755.06,
    "B": 0,
    "A": 0
   },
@@ -540,9 +540,9 @@
    "date": "2026-11-27",
    "funds": 16198.58,
    "msci": 16187.73,
-   "plan": 14953.35,
+   "plan": 14754.13,
    "msci_after_tax": 16187.73,
-   "plan_after_tax": 14953.35,
+   "plan_after_tax": 14754.13,
    "B": 0,
    "A": 0
   },
@@ -550,9 +550,9 @@
    "date": "2026-11-30",
    "funds": 16333.45,
    "msci": 16355.02,
-   "plan": 15029.68,
+   "plan": 14829.52,
    "msci_after_tax": 16348.4,
-   "plan_after_tax": 15029.68,
+   "plan_after_tax": 14829.52,
    "B": 0,
    "A": 0
   },
@@ -560,9 +560,9 @@
    "date": "2026-12-01",
    "funds": 16403.65,
    "msci": 16482.81,
-   "plan": 14911.8,
+   "plan": 14713.47,
    "msci_after_tax": 16452.61,
-   "plan_after_tax": 14911.8,
+   "plan_after_tax": 14713.47,
    "B": 0,
    "A": 0
   },
@@ -570,9 +570,9 @@
    "date": "2026-12-02",
    "funds": 16497.92,
    "msci": 16547.87,
-   "plan": 14987.19,
+   "plan": 14788.58,
    "msci_after_tax": 16505.66,
-   "plan_after_tax": 14987.19,
+   "plan_after_tax": 14788.58,
    "B": 0,
    "A": 0
   },
@@ -580,9 +580,9 @@
    "date": "2026-12-03",
    "funds": 16558.2,
    "msci": 16703.54,
-   "plan": 15139.25,
+   "plan": 14940.66,
    "msci_after_tax": 16632.61,
-   "plan_after_tax": 15139.25,
+   "plan_after_tax": 14940.66,
    "B": 0,
    "A": 0
   },
@@ -590,9 +590,9 @@
    "date": "2026-12-04",
    "funds": 16623.58,
    "msci": 16575.75,
-   "plan": 15234.16,
+   "plan": 15033.37,
    "msci_after_tax": 16528.4,
-   "plan_after_tax": 15234.16,
+   "plan_after_tax": 15033.37,
    "B": 0,
    "A": 0
   },
@@ -600,9 +600,9 @@
    "date": "2026-12-07",
    "funds": 16599.86,
    "msci": 16217.93,
-   "plan": 15184.73,
+   "plan": 14984.89,
    "msci_after_tax": 16217.93,
-   "plan_after_tax": 15184.73,
+   "plan_after_tax": 14984.89,
    "B": 0,
    "A": 0
   },
@@ -610,9 +610,9 @@
    "date": "2026-12-08",
    "funds": 16544.0,
    "msci": 16194.7,
-   "plan": 15248.81,
+   "plan": 15048.07,
    "msci_after_tax": 16194.7,
-   "plan_after_tax": 15248.81,
+   "plan_after_tax": 15048.07,
    "B": 0,
    "A": 0
   },
@@ -620,9 +620,9 @@
    "date": "2026-12-09",
    "funds": 16510.29,
    "msci": 16276.02,
-   "plan": 15237.24,
+   "plan": 15037.04,
    "msci_after_tax": 16276.02,
-   "plan_after_tax": 15237.24,
+   "plan_after_tax": 15037.04,
    "B": 0,
    "A": 0
   },
@@ -630,9 +630,9 @@
    "date": "2026-12-10",
    "funds": 16520.85,
    "msci": 16052.97,
-   "plan": 15343.4,
+   "plan": 15140.33,
    "msci_after_tax": 16052.97,
-   "plan_after_tax": 15343.4,
+   "plan_after_tax": 15140.33,
    "B": 0,
    "A": 0
   },
@@ -640,9 +640,9 @@
    "date": "2026-12-11",
    "funds": 16285.64,
    "msci": 16059.94,
-   "plan": 15389.29,
+   "plan": 15184.61,
    "msci_after_tax": 16059.94,
-   "plan_after_tax": 15389.29,
+   "plan_after_tax": 15184.61,
    "B": 0,
    "A": 0
   },
@@ -650,9 +650,9 @@
    "date": "2026-12-14",
    "funds": 16250.96,
    "msci": 16013.47,
-   "plan": 15424.66,
+   "plan": 15218.33,
    "msci_after_tax": 16013.47,
-   "plan_after_tax": 15424.66,
+   "plan_after_tax": 15218.33,
    "B": 0,
    "A": 0
   },
@@ -660,9 +660,9 @@
    "date": "2026-12-15",
    "funds": 16198.67,
    "msci": 15783.44,
-   "plan": 15428.61,
+   "plan": 15223.13,
    "msci_after_tax": 15783.44,
-   "plan_after_tax": 15428.61,
+   "plan_after_tax": 15223.13,
    "B": 0,
    "A": 0
   },
@@ -670,9 +670,9 @@
    "date": "2026-12-16",
    "funds": 16072.78,
    "msci": 15795.06,
-   "plan": 15390.03,
+   "plan": 15183.99,
    "msci_after_tax": 15795.06,
-   "plan_after_tax": 15390.03,
+   "plan_after_tax": 15183.99,
    "B": 0,
    "A": 0
   },
@@ -683,6 +683,16 @@
    "plan": 15115.19,
    "msci_after_tax": 16234.2,
    "plan_after_tax": 15115.19,
+   "B": 0,
+   "A": 0
+  },
+  {
+   "date": "2026-12-18",
+   "funds": 16113.11,
+   "msci": 16526.96,
+   "plan": 15102.24,
+   "msci_after_tax": 16488.61,
+   "plan_after_tax": 15102.24,
    "B": 0,
    "A": 0
   }
@@ -812,40 +822,40 @@
    "sleeve": "M",
    "product": "MSCI",
    "units": 1161.7431,
-   "price": 13.974,
-   "value": 16234.2
+   "price": 14.226,
+   "value": 16526.96
   },
   {
    "depot": "Michael Wittemann Premium Fonds",
    "sleeve": "G",
    "product": "GOLD",
    "units": 28.0,
-   "price": 110.4,
-   "value": 3091.2
+   "price": 109.8,
+   "value": 3074.4
   },
   {
    "depot": "Michael Wittemann Premium Fonds",
    "sleeve": "B",
    "product": "UST20",
    "units": 2920.0,
-   "price": 2.7728,
-   "value": 8096.58
+   "price": 2.7758,
+   "value": 8105.34
   },
   {
    "depot": "Michael Wittemann Premium Fonds",
    "sleeve": "A",
    "product": "UST710",
    "units": 13.0,
-   "price": 154.065,
-   "value": 2002.85
+   "price": 154.475,
+   "value": 2008.17
   },
   {
    "depot": "Michael Wittemann Premium Fonds",
    "sleeve": "A",
    "product": "GOLD",
    "units": 17.0,
-   "price": 110.4,
-   "value": 1876.8
+   "price": 109.8,
+   "value": 1866.6
   },
   {
    "depot": "Michael Wittemann Premium Fonds",
@@ -853,7 +863,7 @@
    "product": "CASH",
    "units": null,
    "price": null,
-   "value": 47.77
+   "value": 47.73
   }
  ],
  "totals": {
@@ -863,7 +873,7 @@
    "loss_pot": 0.0
   },
   "Michael Wittemann Premium Fonds": {
-   "fees": 2.42,
+   "fees": 2.46,
    "taxes": -107.58,
    "loss_pot": -855.47
   }
@@ -935,12 +945,5 @@
   "tax": "26,375 % Abgeltungsteuer und Soli auf jeden realisierten Gewinn, Verlustverrechnung, kein Sparer-Pauschbetrag, keine Kirchensteuer. MSCI-Fonds 30 % Teilfreistellung, Plan-Produkte ohne. Xetra-Gold nach einem Jahr steuerfrei. Vorabpauschale und Steuer auf Ausschuettungen nicht beruecksichtigt.",
   "prices": "Kurse von Yahoo Finance, um Ausschuettungen bereinigt. Handel zum Eroeffnungskurs plus/minus halbem Spread (je Produkt geschaetzt)."
  },
- "stale": [],
- "live": {
-  "time": "2026-12-18T18:00+00:00",
-  "plan": 15102.28,
-  "msci": 16526.96,
-  "funds": 16113.12,
-  "funds_raw": 16711.99
- }
+ "stale": []
 }
