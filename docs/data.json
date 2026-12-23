@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T12:35+00:00",
+ "generated": "2026-12-23T15:01+00:00",
  "plan_name": "Michael Wittemann Premium Fonds",
  "start": "2026-09-29",
  "capital": 16310.98,
@@ -24,7 +24,7 @@
       "name": "6-Monats-Rendite",
       "ok": false,
       "trigger_price": 714.39,
-      "move": 0.0675,
+      "move": 0.0676,
       "text": "morgen positiv, solange Schluss über 714.39 $"
      },
      {
@@ -60,12 +60,12 @@
    "A": 0.077
   },
   "us_date": "2026-12-22",
-  "qqq_close": 669.19,
+  "qqq_close": 669.17,
   "qqq_ma200": 685.88,
   "qqq_vol20": 0.304,
   "qqq_mom126": -0.0557,
   "qqq_trend_on": 0,
-  "spy_close": 728.7,
+  "spy_close": 728.68,
   "spy_ma200": 732.17,
   "B": 0,
   "A": 0
@@ -970,7 +970,7 @@
   "time": "2026-12-23T13:27+00:00",
   "plan": 14997.5,
   "msci": 16487.46,
-  "funds": 16475.0,
+  "funds": 16474.99,
   "funds_raw": 17087.32
  }
 }
