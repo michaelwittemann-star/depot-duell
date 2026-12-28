@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T14:21+00:00",
+ "generated": "2026-12-28T14:43+00:00",
  "plan_name": "Michael Wittemann Premium Fonds",
  "start": "2026-09-29",
  "capital": 16310.98,
@@ -698,7 +698,7 @@
   },
   {
    "date": "2026-12-21",
-   "funds": 16278.0,
+   "funds": 16396.85,
    "msci": 16480.49,
    "plan": 15012.09,
    "msci_after_tax": 16450.71,
