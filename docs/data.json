@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T18:00+00:00",
+ "generated": "2026-12-29T03:58+00:00",
  "plan_name": "Michael Wittemann Premium Fonds",
  "start": "2026-09-29",
  "capital": 16310.98,
@@ -11,62 +11,62 @@
  "signal": {
   "forecast": {
    "B": {
-    "sigma_day": 0.0184,
+    "sigma_day": 0.0176,
     "conditions": [
      {
       "name": "200-Tage-Schnitt",
       "ok": false,
-      "trigger_price": 721.63,
-      "move": 0.0599,
-      "text": "kippt auf an bei Schluss über 721.63 $"
+      "trigger_price": 722.09,
+      "move": 0.064,
+      "text": "kippt auf an bei Schluss über 722.09 $"
      },
      {
       "name": "6-Monats-Rendite",
       "ok": false,
-      "trigger_price": 722.07,
-      "move": 0.0606,
-      "text": "morgen positiv, solange Schluss über 722.07 $"
+      "trigger_price": 734.35,
+      "move": 0.082,
+      "text": "morgen positiv, solange Schluss über 734.35 $"
      },
      {
       "name": "20-Tage-Schwankung",
       "ok": true,
-      "value": 0.292,
-      "move": 0.0294,
-      "text": "jetzt 29 %, über 30 % bei einer Tagesbewegung von mehr als 2.9 %"
+      "value": 0.2799,
+      "move": 0.031,
+      "text": "jetzt 28 %, über 30 % bei einer Tagesbewegung von mehr als 3.1 %"
      }
     ],
     "p1": 0.0,
-    "p5": 0.005,
+    "p5": 0.007,
     "flat": []
    },
    "A": {
-    "sigma_day": 0.0134,
+    "sigma_day": 0.0129,
     "conditions": [
      {
       "name": "200-Tage-Schnitt",
       "ok": false,
-      "trigger_price": 770.08,
-      "move": 0.0403,
-      "text": "kippt auf an bei Schluss über 770.08 $"
+      "trigger_price": 770.52,
+      "move": 0.0432,
+      "text": "kippt auf an bei Schluss über 770.52 $"
      }
     ],
-    "p1": 0.002,
-    "p5": 0.077,
+    "p1": 0.001,
+    "p5": 0.058,
     "flat": []
    }
   },
   "forecast_prev": {
-   "B": 0.007,
-   "A": 0.047
+   "B": 0.005,
+   "A": 0.077
   },
-  "us_date": "2026-12-24",
-  "qqq_close": 680.84,
-  "qqq_ma200": 686.63,
-  "qqq_vol20": 0.2929,
-  "qqq_mom126": -0.0337,
+  "us_date": "2026-12-28",
+  "qqq_close": 678.67,
+  "qqq_ma200": 687.05,
+  "qqq_vol20": 0.2806,
+  "qqq_mom126": -0.0601,
   "qqq_trend_on": 0,
-  "spy_close": 740.23,
-  "spy_ma200": 732.85,
+  "spy_close": 738.58,
+  "spy_ma200": 733.25,
   "B": 0,
   "A": 0
  },
@@ -98,7 +98,7 @@
    "isin": "",
    "units": 56.805,
    "sold": 7613.07,
-   "price": 138.16
+   "price": 138.72
   }
  },
  "funds_start": 16310.98,
@@ -728,7 +728,7 @@
   },
   {
    "date": "2026-12-28",
-   "funds": 16585.42,
+   "funds": 16616.09,
    "msci": 16680.31,
    "plan": 14970.44,
    "msci_after_tax": 16613.66,
