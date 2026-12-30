@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T15:54+00:00",
+ "generated": "2026-12-30T02:12+00:00",
  "plan_name": "Michael Wittemann Premium Fonds",
  "start": "2026-09-29",
  "capital": 16310.98,
@@ -16,27 +16,27 @@
      {
       "name": "200-Tage-Schnitt",
       "ok": false,
-      "trigger_price": 722.09,
-      "move": 0.064,
-      "text": "kippt auf an bei Schluss über 722.09 $"
+      "trigger_price": 722.5,
+      "move": 0.0708,
+      "text": "kippt auf an bei Schluss über 722.50 $"
      },
      {
       "name": "6-Monats-Rendite",
       "ok": false,
-      "trigger_price": 734.35,
-      "move": 0.082,
-      "text": "morgen positiv, solange Schluss über 734.35 $"
+      "trigger_price": 723.15,
+      "move": 0.0718,
+      "text": "morgen positiv, solange Schluss über 723.15 $"
      },
      {
       "name": "20-Tage-Schwankung",
       "ok": true,
-      "value": 0.2799,
-      "move": 0.031,
-      "text": "jetzt 28 %, über 30 % bei einer Tagesbewegung von mehr als 3.1 %"
+      "value": 0.2792,
+      "move": 0.0361,
+      "text": "jetzt 28 %, über 30 % bei einer Tagesbewegung von mehr als 3.6 %"
      }
     ],
     "p1": 0.0,
-    "p5": 0.007,
+    "p5": 0.003,
     "flat": []
    },
    "A": {
@@ -45,28 +45,28 @@
      {
       "name": "200-Tage-Schnitt",
       "ok": false,
-      "trigger_price": 770.52,
-      "move": 0.0432,
-      "text": "kippt auf an bei Schluss über 770.52 $"
+      "trigger_price": 770.91,
+      "move": 0.047,
+      "text": "kippt auf an bei Schluss über 770.91 $"
      }
     ],
-    "p1": 0.001,
-    "p5": 0.058,
+    "p1": 0.0,
+    "p5": 0.044,
     "flat": []
    }
   },
   "forecast_prev": {
-   "B": 0.005,
-   "A": 0.077
+   "B": 0.007,
+   "A": 0.058
   },
-  "us_date": "2026-12-28",
-  "qqq_close": 678.67,
-  "qqq_ma200": 687.05,
-  "qqq_vol20": 0.2806,
-  "qqq_mom126": -0.0601,
+  "us_date": "2026-12-29",
+  "qqq_close": 674.72,
+  "qqq_ma200": 687.47,
+  "qqq_vol20": 0.2801,
+  "qqq_mom126": -0.0812,
   "qqq_trend_on": 0,
-  "spy_close": 738.58,
-  "spy_ma200": 733.25,
+  "spy_close": 736.27,
+  "spy_ma200": 733.66,
   "B": 0,
   "A": 0
  },
@@ -84,21 +84,21 @@
    "isin": "DE0009848119",
    "units": 28.194,
    "sold": 4692.0,
-   "price": 175.5
+   "price": 177.58
   },
   "0P00000CT1.F": {
    "name": "DWS Deutschland",
    "isin": "DE0008490962",
    "units": 12.816,
    "sold": 4140.97,
-   "price": 343.76
+   "price": 345.95
   },
   "0P00019QIN.F": {
    "name": "Sparkasse Karlsruhe - Premium Fonds",
    "isin": "",
    "units": 56.805,
    "sold": 7613.07,
-   "price": 138.72
+   "price": 139.14
   }
  },
  "funds_start": 16310.98,
@@ -728,11 +728,21 @@
   },
   {
    "date": "2026-12-28",
-   "funds": 16616.09,
+   "funds": 16666.19,
    "msci": 16680.31,
    "plan": 14970.44,
    "msci_after_tax": 16613.66,
    "plan_after_tax": 14970.44,
+   "B": 0,
+   "A": 0
+  },
+  {
+   "date": "2026-12-29",
+   "funds": 16722.7,
+   "msci": 16694.25,
+   "plan": 14942.11,
+   "msci_after_tax": 16625.03,
+   "plan_after_tax": 14942.11,
    "B": 0,
    "A": 0
   }
@@ -862,40 +872,40 @@
    "sleeve": "M",
    "product": "MSCI",
    "units": 1161.7431,
-   "price": 14.358,
-   "value": 16680.31
+   "price": 14.37,
+   "value": 16694.25
   },
   {
    "depot": "Michael Wittemann Premium Fonds",
    "sleeve": "G",
    "product": "GOLD",
    "units": 28.0,
-   "price": 108.02,
-   "value": 3024.56
+   "price": 107.48,
+   "value": 3009.44
   },
   {
    "depot": "Michael Wittemann Premium Fonds",
    "sleeve": "B",
    "product": "UST20",
    "units": 2920.0,
-   "price": 2.7591,
-   "value": 8056.57
+   "price": 2.7572,
+   "value": 8051.02
   },
   {
    "depot": "Michael Wittemann Premium Fonds",
    "sleeve": "A",
    "product": "UST710",
    "units": 13.0,
-   "price": 154.28,
-   "value": 2005.64
+   "price": 154.4,
+   "value": 2007.2
   },
   {
    "depot": "Michael Wittemann Premium Fonds",
    "sleeve": "A",
    "product": "GOLD",
    "units": 17.0,
-   "price": 108.02,
-   "value": 1836.34
+   "price": 107.48,
+   "value": 1827.16
   },
   {
    "depot": "Michael Wittemann Premium Fonds",
@@ -903,7 +913,7 @@
    "product": "CASH",
    "units": null,
    "price": null,
-   "value": 47.33
+   "value": 47.29
   }
  ],
  "totals": {
@@ -913,7 +923,7 @@
    "loss_pot": 0.0
   },
   "Michael Wittemann Premium Fonds": {
-   "fees": 2.86,
+   "fees": 2.9,
    "taxes": -107.58,
    "loss_pot": -855.47
   }
@@ -985,12 +995,5 @@
   "tax": "26,375 % Abgeltungsteuer und Soli auf jeden realisierten Gewinn, Verlustverrechnung, kein Sparer-Pauschbetrag, keine Kirchensteuer. MSCI-Fonds 30 % Teilfreistellung, Plan-Produkte ohne. Xetra-Gold nach einem Jahr steuerfrei. Vorabpauschale und Steuer auf Ausschuettungen nicht beruecksichtigt.",
   "prices": "Kurse von Yahoo Finance, um Ausschuettungen bereinigt. Handel zum Eroeffnungskurs plus/minus halbem Spread (je Produkt geschaetzt)."
  },
- "stale": [],
- "live": {
-  "time": "2026-12-29T21:46+00:00",
-  "plan": 14942.15,
-  "msci": 16694.25,
-  "funds": 16585.42,
-  "funds_raw": 17201.85
- }
+ "stale": []
 }
