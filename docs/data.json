@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T15:34+00:00",
+ "generated": "2027-01-01T02:06+00:00",
  "plan_name": "Michael Wittemann Premium Fonds",
  "start": "2026-09-29",
  "capital": 16310.98,
@@ -11,28 +11,28 @@
  "signal": {
   "forecast": {
    "B": {
-    "sigma_day": 0.0172,
+    "sigma_day": 0.0174,
     "conditions": [
      {
       "name": "200-Tage-Schnitt",
       "ok": false,
-      "trigger_price": 722.87,
-      "move": 0.0795,
-      "text": "kippt auf an bei Schluss über 722.87 $"
+      "trigger_price": 723.24,
+      "move": 0.0917,
+      "text": "kippt auf an bei Schluss über 723.24 $"
      },
      {
       "name": "6-Monats-Rendite",
       "ok": false,
-      "trigger_price": 710.62,
-      "move": 0.0612,
-      "text": "morgen positiv, solange Schluss über 710.62 $"
+      "trigger_price": 720.81,
+      "move": 0.088,
+      "text": "morgen positiv, solange Schluss über 720.81 $"
      },
      {
       "name": "20-Tage-Schwankung",
       "ok": true,
-      "value": 0.2738,
-      "move": 0.0356,
-      "text": "jetzt 27 %, über 30 % bei einer Tagesbewegung von mehr als 3.6 %"
+      "value": 0.2758,
+      "move": 0.0346,
+      "text": "jetzt 28 %, über 30 % bei einer Tagesbewegung von mehr als 3.5 %"
      }
     ],
     "p1": 0.0,
@@ -40,33 +40,33 @@
     "flat": []
    },
    "A": {
-    "sigma_day": 0.0129,
+    "sigma_day": 0.0131,
     "conditions": [
      {
       "name": "200-Tage-Schnitt",
       "ok": false,
-      "trigger_price": 771.26,
-      "move": 0.0571,
-      "text": "kippt auf an bei Schluss über 771.26 $"
+      "trigger_price": 771.63,
+      "move": 0.0667,
+      "text": "kippt auf an bei Schluss über 771.63 $"
      }
     ],
     "p1": 0.0,
-    "p5": 0.021,
+    "p5": 0.01,
     "flat": []
    }
   },
   "forecast_prev": {
-   "B": 0.003,
-   "A": 0.044
+   "B": 0.0,
+   "A": 0.021
   },
-  "us_date": "2026-12-30",
-  "qqq_close": 669.63,
-  "qqq_ma200": 687.83,
-  "qqq_vol20": 0.2747,
-  "qqq_mom126": -0.074,
+  "us_date": "2026-12-31",
+  "qqq_close": 662.52,
+  "qqq_ma200": 688.14,
+  "qqq_vol20": 0.2767,
+  "qqq_mom126": -0.0677,
   "qqq_trend_on": 0,
-  "spy_close": 729.61,
-  "spy_ma200": 733.99,
+  "spy_close": 723.41,
+  "spy_ma200": 734.29,
   "B": 0,
   "A": 0
  },
@@ -1005,12 +1005,5 @@
   "tax": "26,375 % Abgeltungsteuer und Soli auf jeden realisierten Gewinn, Verlustverrechnung, kein Sparer-Pauschbetrag, keine Kirchensteuer. MSCI-Fonds 30 % Teilfreistellung, Plan-Produkte ohne. Xetra-Gold nach einem Jahr steuerfrei. Vorabpauschale und Steuer auf Ausschuettungen nicht beruecksichtigt.",
   "prices": "Kurse von Yahoo Finance, um Ausschuettungen bereinigt. Handel zum Eroeffnungskurs plus/minus halbem Spread (je Produkt geschaetzt)."
  },
- "stale": [],
- "live": {
-  "time": "2026-12-31T21:16+00:00",
-  "plan": 14933.82,
-  "msci": 16829.01,
-  "funds": 16759.43,
-  "funds_raw": 17382.33
- }
+ "stale": []
 }
