@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T15:57+00:00",
+ "generated": "2027-01-02T02:11+00:00",
  "plan_name": "Michael Wittemann Premium Fonds",
  "start": "2026-09-29",
  "capital": 16310.98,
@@ -1005,12 +1005,5 @@
   "tax": "26,375 % Abgeltungsteuer und Soli auf jeden realisierten Gewinn, Verlustverrechnung, kein Sparer-Pauschbetrag, keine Kirchensteuer. MSCI-Fonds 30 % Teilfreistellung, Plan-Produkte ohne. Xetra-Gold nach einem Jahr steuerfrei. Vorabpauschale und Steuer auf Ausschuettungen nicht beruecksichtigt.",
   "prices": "Kurse von Yahoo Finance, um Ausschuettungen bereinigt. Handel zum Eroeffnungskurs plus/minus halbem Spread (je Produkt geschaetzt)."
  },
- "stale": [],
- "live": {
-  "time": "2027-01-01T21:38+00:00",
-  "plan": 14933.82,
-  "msci": 16829.01,
-  "funds": 16759.43,
-  "funds_raw": 17382.33
- }
+ "stale": []
 }
